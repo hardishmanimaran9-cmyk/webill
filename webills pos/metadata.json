@@ -1,0 +1,11 @@
+{
+  "name": "Remix: WeBills Shoppee POS",
+  "description": "A high-fidelity full-stack AI-infused offline-first Mobile and Desktop billing app featuring AI voice invoicing, image bill scanning, smart inventory analytics, and automated multi-lingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
